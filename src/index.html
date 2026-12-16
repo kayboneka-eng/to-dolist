@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO list</title>
+</head>
+<body>
+    <header>
+        <h1>My To-Do List</h1>
+    </header>
+
+    <main>
+        <section id="projects-container">
+            <h2>My Projects</h2>
+            <div id="projects-list"></div>
+        </section>
+
+        <button id="add-project-btn">Add Project</button>
+    </main>¨
+    <dialog id="task-dialog">
+        <form id="task-form">
+            <label for="task-name">Task Name</label>
+            <input type="text" id="task-name" name="title" required>
+            <label for="Description">Description</label>
+            <textarea id="task-description" name="description"></textarea>
+            <label for="Date">Date:</label>
+            <input type="date" id="task-date" name="date">
+            <label for="priority">Priority:</label>
+            <select id="priority" name="priority">
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+            <button type="submit">Add task</button>
+        </form>
+    </dialog>
+
+</body>
+</html>

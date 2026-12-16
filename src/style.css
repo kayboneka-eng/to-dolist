@@ -1,0 +1,194 @@
+
+/* General reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #F1F5F9;
+    color: #1E293B;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background-color: #172554;
+    color: #FFFFFF;
+    padding: 28px 40px;
+    box-shadow: 0 3px 10px rgba(23, 37, 84, 0.15);
+}
+
+header h1 {
+    font-size: 28px;
+    letter-spacing: 0.5px;
+}
+
+/* Main */
+main {
+    max-width: 1000px;
+    margin: 45px auto;
+    padding: 0 25px;
+}
+
+#projects-container h2 {
+    margin-bottom: 25px;
+    font-size: 25px;
+    color: #172554;
+}
+
+/* Projects */
+#projects-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 22px;
+}
+
+.project-element {
+    background-color: #FFFFFF;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+/* Tasks */
+.project-element > div {
+    background-color: #F1F5F9;
+    padding: 12px;
+    border-radius: 7px;
+    border-left: 4px solid #0F766E;
+    font-size: 15px;
+    font-weight: normal;
+}
+
+/* General buttons */
+button {
+    padding: 11px 16px;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* Add project */
+#add-project-btn {
+    margin-top: 25px;
+    background-color: #0F766E;
+    color: #FFFFFF;
+}
+
+#add-project-btn:hover {
+    background-color: #115E59;
+}
+
+/* Add task */
+.addtaskbtn {
+    background-color: #CCFBF1;
+    color: #115E59;
+}
+
+.addtaskbtn:hover {
+    background-color: #99F6E4;
+}
+
+/* Delete */
+.deletebtn {
+    background-color: #FEE2E2;
+    color: #B91C1C;
+}
+
+.deletebtn:hover {
+    background-color: #FECACA;
+}
+
+/* Dialog */
+#task-dialog {
+    width: 420px;
+    max-width: 90%;
+    margin: auto;
+    padding: 30px;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    background-color: #FFFFFF;
+    box-shadow: 0 15px 40px rgba(15, 23, 42, 0.2);
+}
+
+#task-dialog::backdrop {
+    background-color: rgba(15, 23, 42, 0.65);
+}
+
+/* Form */
+#task-form {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+#task-form label {
+    font-weight: 600;
+    color: #172554;
+    font-size: 14px;
+}
+
+#task-form input,
+#task-form textarea,
+#task-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 7px;
+    background-color: #F8FAFC;
+    color: #1E293B;
+    font: inherit;
+}
+
+#task-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+#task-form input:focus,
+#task-form textarea:focus,
+#task-form select:focus {
+    outline: none;
+    border-color: #0F766E;
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
+}
+
+/* Submit */
+#task-form button {
+    margin-top: 10px;
+    padding: 13px;
+    background-color: #0F766E;
+    color: #FFFFFF;
+    font-size: 15px;
+}
+
+#task-form button:hover {
+    background-color: #115E59;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    header {
+        padding: 22px;
+    }
+
+    main {
+        margin: 30px auto;
+    }
+
+    #task-dialog {
+        padding: 22px;
+    }
+}
